@@ -1,0 +1,1 @@
+This script was made by me for making script/hack on roblox more easy
